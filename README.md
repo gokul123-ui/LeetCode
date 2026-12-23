@@ -21,4 +21,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gokul123-ui/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Array
+|  |
+| ------- |
+| [0059-spiral-matrix-ii](https://github.com/gokul123-ui/LeetCode/tree/master/0059-spiral-matrix-ii) |
+## Matrix
+|  |
+| ------- |
+| [0059-spiral-matrix-ii](https://github.com/gokul123-ui/LeetCode/tree/master/0059-spiral-matrix-ii) |
+## Simulation
+|  |
+| ------- |
+| [0059-spiral-matrix-ii](https://github.com/gokul123-ui/LeetCode/tree/master/0059-spiral-matrix-ii) |
 <!---LeetCode Topics End-->
