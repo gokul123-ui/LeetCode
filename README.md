@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/gokul123-ui/LeetCode/tree/master/0319-bulb-switcher) |
 | [1518-water-bottles](https://github.com/gokul123-ui/LeetCode/tree/master/1518-water-bottles) |
 | [2396-strictly-palindromic-number](https://github.com/gokul123-ui/LeetCode/tree/master/2396-strictly-palindromic-number) |
 ## Two Pointers
@@ -51,5 +52,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/gokul123-ui/LeetCode/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/gokul123-ui/LeetCode/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->
