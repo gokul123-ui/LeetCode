@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/gokul123-ui/LeetCode/tree/master/0059-spiral-matrix-ii) |
+| [1518-water-bottles](https://github.com/gokul123-ui/LeetCode/tree/master/1518-water-bottles) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [1518-water-bottles](https://github.com/gokul123-ui/LeetCode/tree/master/1518-water-bottles) |
 | [2396-strictly-palindromic-number](https://github.com/gokul123-ui/LeetCode/tree/master/2396-strictly-palindromic-number) |
 ## Two Pointers
 |  |
