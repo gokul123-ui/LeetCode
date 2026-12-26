@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2491-divide-players-into-teams-of-equal-skill](https://github.com/gokul123-ui/LeetCode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gokul123-ui/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/gokul123-ui/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## String
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [2491-divide-players-into-teams-of-equal-skill](https://github.com/gokul123-ui/LeetCode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gokul123-ui/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/gokul123-ui/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Counting
@@ -28,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/gokul123-ui/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [1480-running-sum-of-1d-array](https://github.com/gokul123-ui/LeetCode/tree/master/1480-running-sum-of-1d-array) |
+| [2491-divide-players-into-teams-of-equal-skill](https://github.com/gokul123-ui/LeetCode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [3842-toggle-light-bulbs](https://github.com/gokul123-ui/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
@@ -53,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2396-strictly-palindromic-number](https://github.com/gokul123-ui/LeetCode/tree/master/2396-strictly-palindromic-number) |
+| [2491-divide-players-into-teams-of-equal-skill](https://github.com/gokul123-ui/LeetCode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 ## Brainteaser
 |  |
 | ------- |
