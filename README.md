@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/gokul123-ui/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [1480-running-sum-of-1d-array](https://github.com/gokul123-ui/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/gokul123-ui/LeetCode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
+| [3502-minimum-cost-to-reach-every-position](https://github.com/gokul123-ui/LeetCode/tree/master/3502-minimum-cost-to-reach-every-position) |
 | [3842-toggle-light-bulbs](https://github.com/gokul123-ui/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
