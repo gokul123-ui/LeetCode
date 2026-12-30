@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/gokul123-ui/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gokul123-ui/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/gokul123-ui/LeetCode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
+| [2562-find-the-array-concatenation-value](https://github.com/gokul123-ui/LeetCode/tree/master/2562-find-the-array-concatenation-value) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/gokul123-ui/LeetCode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [3502-minimum-cost-to-reach-every-position](https://github.com/gokul123-ui/LeetCode/tree/master/3502-minimum-cost-to-reach-every-position) |
 | [3842-toggle-light-bulbs](https://github.com/gokul123-ui/LeetCode/tree/master/3842-toggle-light-bulbs) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/gokul123-ui/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [1518-water-bottles](https://github.com/gokul123-ui/LeetCode/tree/master/1518-water-bottles) |
+| [2562-find-the-array-concatenation-value](https://github.com/gokul123-ui/LeetCode/tree/master/2562-find-the-array-concatenation-value) |
 | [3842-toggle-light-bulbs](https://github.com/gokul123-ui/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2396-strictly-palindromic-number](https://github.com/gokul123-ui/LeetCode/tree/master/2396-strictly-palindromic-number) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/gokul123-ui/LeetCode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
+| [2562-find-the-array-concatenation-value](https://github.com/gokul123-ui/LeetCode/tree/master/2562-find-the-array-concatenation-value) |
 ## Brainteaser
 |  |
 | ------- |
