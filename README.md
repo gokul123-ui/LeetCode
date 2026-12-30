@@ -5,12 +5,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/gokul123-ui/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gokul123-ui/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/gokul123-ui/LeetCode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gokul123-ui/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/gokul123-ui/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gokul123-ui/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gokul123-ui/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
@@ -25,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gokul123-ui/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gokul123-ui/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
 |  |
@@ -32,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/gokul123-ui/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/gokul123-ui/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [1480-running-sum-of-1d-array](https://github.com/gokul123-ui/LeetCode/tree/master/1480-running-sum-of-1d-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gokul123-ui/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/gokul123-ui/LeetCode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/gokul123-ui/LeetCode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [3502-minimum-cost-to-reach-every-position](https://github.com/gokul123-ui/LeetCode/tree/master/3502-minimum-cost-to-reach-every-position) |
