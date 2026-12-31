@@ -78,4 +78,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/gokul123-ui/LeetCode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/gokul123-ui/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
