@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/gokul123-ui/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0387-first-unique-character-in-a-string](https://github.com/gokul123-ui/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gokul123-ui/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/gokul123-ui/LeetCode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gokul123-ui/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -12,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/gokul123-ui/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gokul123-ui/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gokul123-ui/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
@@ -27,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/gokul123-ui/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gokul123-ui/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gokul123-ui/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
@@ -82,4 +85,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/gokul123-ui/LeetCode/tree/master/1791-find-center-of-star-graph) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/gokul123-ui/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
