@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/gokul123-ui/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/gokul123-ui/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0713-subarray-product-less-than-k](https://github.com/gokul123-ui/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [1480-running-sum-of-1d-array](https://github.com/gokul123-ui/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gokul123-ui/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/gokul123-ui/LeetCode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0713-subarray-product-less-than-k](https://github.com/gokul123-ui/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [1480-running-sum-of-1d-array](https://github.com/gokul123-ui/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 ## Math
 |  |
@@ -93,8 +95,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/gokul123-ui/LeetCode/tree/master/0278-first-bad-version) |
+| [0713-subarray-product-less-than-k](https://github.com/gokul123-ui/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 ## Interactive
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/gokul123-ui/LeetCode/tree/master/0278-first-bad-version) |
+## Sliding Window
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/gokul123-ui/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 <!---LeetCode Topics End-->
